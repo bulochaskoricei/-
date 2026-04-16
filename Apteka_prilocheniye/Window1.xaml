@@ -1,0 +1,17 @@
+﻿<Window x:Class="Apteka_prilocheniye.Window1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Apteka_prilocheniye"
+        mc:Ignorable="d"
+            Title="Window1" Height="372" Width="798">
+    <Grid Background="#FFAAE9F5">
+        <Label Content="Авторизация" Foreground="Black" FontSize="24" Margin="0,21,281,0" Height="60" VerticalAlignment="Top" HorizontalAlignment="Right" Width="160"/>
+        <Label Content="Логин" Foreground="Black" FontSize="16" Margin="290,63,394,0" Height="55" VerticalAlignment="Top"/>
+        <TextBox Style="{DynamicResource TextBoxStyle1}" x:Name="Login" TextWrapping="Wrap"  FontSize="16" Margin="290,101,214,0" Height="40" VerticalAlignment="Top"/>
+        <Label Content="Пароль" Foreground="Black" FontSize="16" Margin="290,143,422,0" RenderTransformOrigin="0.531,0.603" Height="43" VerticalAlignment="Top"/>
+        <PasswordBox Style="{DynamicResource PasswordBoxStyle1}" x:Name="Pasvord"  FontSize="16" Margin="290,178,214,0" Height="40" VerticalAlignment="Top"/>
+        <Button Style="{DynamicResource ButtonStyle1}" x:Name="Zaregistrirovatca" Content="Авторизоваться" Foreground="Black" FontSize="16" Width="180" BorderBrush="White" Background="#FF7CC37A" Click="Regis_Click" HorizontalAlignment="Left" VerticalAlignment="Top" Height="40" Margin="347,246,0,0"/>
+    </Grid>
+</Window>

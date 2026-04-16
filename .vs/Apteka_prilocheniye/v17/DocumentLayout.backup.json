@@ -1,0 +1,129 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|c:\\users\\user\\desktop\\apteka_prilocheniye\\apteka_prilocheniye\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\apteka_prilocheniye\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\window2.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\apteka_prilocheniye\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\window1.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\apteka_prilocheniye\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\apteka_prilocheniye\\window1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\window1.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\apteka_prilocheniye\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\model1.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\apteka_prilocheniye\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7E82482A-FA8B-426E-B3DE-AB62EB2AB494}|Apteka_prilocheniye\\Apteka_prilocheniye.csproj|solutionrelative:apteka_prilocheniye\\model1.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Window1.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Window1.xaml",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\Window1.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Window1.xaml",
+              "RelativeToolTip": "Apteka_prilocheniye\\Window1.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-28T15:30:44.591Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Model1.edmx [Diagram1]",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Model1.edmx",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\Model1.edmx",
+              "ToolTip": "C:\\Users\\\u0413\u043E\u0441\u0442\u044C.B309-04.007\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Model1.edmx [Diagram1]",
+              "RelativeToolTip": "..\\..\\..\\\u0413\u043E\u0441\u0442\u044C.B309-04.007\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Model1.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-10-28T14:59:00.475Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Model1.Context.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Model1.Context.cs",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\Model1.Context.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Model1.Context.cs",
+              "RelativeToolTip": "Apteka_prilocheniye\\Model1.Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T14:59:33.858Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\MainWindow.xaml",
+              "RelativeToolTip": "Apteka_prilocheniye\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T11:00:30.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Window2.xaml",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Window2.xaml",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\Window2.xaml",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Window2.xaml",
+              "RelativeToolTip": "Apteka_prilocheniye\\Window2.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-20T11:11:26.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Window1.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Window1.xaml.cs",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\Window1.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\Window1.xaml.cs",
+              "RelativeToolTip": "Apteka_prilocheniye\\Window1.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAowCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:09:57.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Apteka_prilocheniye\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\user\\Desktop\\Apteka_prilocheniye\\Apteka_prilocheniye\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Apteka_prilocheniye\\MainWindow.xaml.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAmwCgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T11:00:29.805Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

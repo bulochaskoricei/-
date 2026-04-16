@@ -1,0 +1,117 @@
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe.config
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.pdb
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.AssemblyReference.cache
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.g.cs
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.g.cs
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.g.cs
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.cache
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.lref
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.baml
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.baml
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.g.resources
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.Properties.Resources.resources
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.GenerateResource.cache
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.CoreCompileInputs.cache
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.pdb
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe.config
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.g.cs
+F:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.baml
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe.config
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.pdb
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csprojAssemblyReference.cache
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.g.cs
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.g.cs
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.g.cs
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.g.cs
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.cache
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.lref
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.baml
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.baml
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.baml
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.g.resources
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.Properties.Resources.resources
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.GenerateResource.cache
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe
+G:\3 Курс\Уп 02\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.pdb
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe.config
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.pdb
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.AssemblyReference.cache
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe.config
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.g.cs
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.g.cs
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.g.cs
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.g.cs
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.cache
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.lref
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.baml
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.baml
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.baml
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.g.resources
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.Properties.Resources.resources
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.GenerateResource.cache
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.CoreCompileInputs.cache
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.pdb
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_Content.g.cs
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.dll
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.xml
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Гость.B309-05.006\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_p.F740E716.Up2Date
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe.config
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.pdb
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.dll
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.xml
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.AssemblyReference.cache
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe.config
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.g.cs
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.g.cs
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.g.cs
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.g.cs
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_Content.g.cs
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.cache
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.lref
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.baml
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.baml
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.baml
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.baml
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.g.resources
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.Properties.Resources.resources
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.GenerateResource.cache
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.CoreCompileInputs.cache
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_p.F740E716.Up2Date
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe
+C:\Users\Гость.B309-04.007\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.pdb
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe.config
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.exe
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\Apteka_prilocheniye.pdb
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.dll
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.xml
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.g.cs
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.g.cs
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.g.cs
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.g.cs
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_Content.g.cs
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.cache
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye_MarkupCompile.lref
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\App.baml
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\MainWindow.baml
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window1.baml
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Window2.baml
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.g.resources
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.Properties.Resources.resources
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.GenerateResource.cache
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_p.F740E716.Up2Date
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.exe
+C:\Users\user\Desktop\Apteka_prilocheniye\Apteka_prilocheniye\obj\Debug\Apteka_prilocheniye.pdb

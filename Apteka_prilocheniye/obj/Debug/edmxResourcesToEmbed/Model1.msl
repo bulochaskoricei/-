@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Mapping Space="C-S" xmlns="http://schemas.microsoft.com/ado/2009/11/mapping/cs">
+  <EntityContainerMapping StorageEntityContainer="user61_dbModelStoreContainer" CdmEntityContainer="user61_dbEntities">
+    <EntitySetMapping Name="client1">
+      <EntityTypeMapping TypeName="user61_dbModel.client1">
+        <MappingFragment StoreEntitySet="client1">
+          <ScalarProperty Name="id_client" ColumnName="id_client" />
+          <ScalarProperty Name="ima" ColumnName="ima" />
+          <ScalarProperty Name="telefon" ColumnName="telefon" />
+          <ScalarProperty Name="Login" ColumnName="Login" />
+          <ScalarProperty Name="Parol" ColumnName="Parol" />
+          <ScalarProperty Name="Date_rochdeniya" ColumnName="Date_rochdeniya" />
+        </MappingFragment>
+      </EntityTypeMapping>
+    </EntitySetMapping>
+  </EntityContainerMapping>
+</Mapping>
